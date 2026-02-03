@@ -1,0 +1,252 @@
+.FooterSection-Area{
+    background: #1bb4b9 none repeat scroll 0 0;
+    padding-bottom: 7px;
+}
+.FooterArea-top{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.Footer-img {
+    margin-bottom: 20px;
+}
+.Footer-address{
+    padding-bottom: 20px;
+}
+.Footer-address span{
+    color: white;
+    font-size: 14px;
+    padding-right: 20px;
+}
+.Footer-address span i{
+    padding-right: 10px;
+}
+/* small screan a responsive */
+@media (max-width: 400px) {
+  .Footer-address span{
+    color: white;
+    font-size: 12px;
+    padding-right: 15px;
+}
+.Footer-address span i{
+    padding-right: 10px;
+}
+}
+
+@media (max-width: 480px) {
+  .Footer-address span{
+    color: white;
+    font-size: 12px;
+    padding-right: 15px;
+}
+.Footer-address span i{
+    padding-right: 10px;
+}
+}
+
+/* ছোট স্ক্রিনের জন্য */
+@media (max-width: 768px) {
+  .Footer-address {
+    flex-direction: column; /* span গুলো নিচে নিচে চলে আসবে */
+    gap: 10px; /* ফাঁকা কম হবে */
+    text-align: center; /* center align হবে */
+  }
+
+  .Footer-address span {
+    display: block;
+    width: 100%;
+  }
+}
+
+@media (max-width: 400px) {
+  .Footer-address {
+    flex-direction: column; /* span গুলো নিচে নিচে চলে আসবে */
+    gap: 10px; /* ফাঁকা কম হবে */
+    text-align: center; /* center align হবে */
+  }
+
+  .Footer-address span {
+    display: block;
+    width: 100%;
+  }
+}
+
+.Footer-underline {
+  width: 100%;
+  height: 1px;
+  background-color: rgb(248, 250, 252, 0.3); /* 🔸 transparency দিয়ে পাতলা look */
+  margin-top: 30px;
+  margin-bottom: 40px;
+}
+.FooterArea-middle{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.FooterArea-about h3{
+    color: white;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.FooterArea-about ul{
+  list-style: none;
+  padding: 0px 0px;
+}
+.FooterArea-about ul li{
+  padding: 5px 0px;
+}
+.FooterArea-about ul li a{
+  text-decoration: none;
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.FooterArea-link h3{
+    color: white;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.FooterArea-link ul{
+  list-style: none;
+  padding: 0px 0px;
+}
+.FooterArea-link ul li{
+  padding: 5px 0px;
+}
+.FooterArea-link ul li a{
+  text-decoration: none;
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.FooterArea-support h3{
+    color: white;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.FooterArea-support ul{
+  list-style: none;
+  padding: 0px 0px;
+}
+.FooterArea-support ul li{
+  padding: 5px 0px;
+}
+.FooterArea-support ul li a{
+  text-decoration: none;
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+
+
+/* ছোট স্ক্রিনের জন্য */
+@media (max-width: 768px) {
+  .FooterArea-about ul, .FooterArea-link ul,.FooterArea-support ul  {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* প্রয়োজন হলে মোড়াবে */
+    gap: 20px;
+  }
+
+  .FooterArea-about ul li, .FooterArea-link ul li, .FooterArea-support ul li  {
+    margin-bottom: 20px;
+  }
+
+  .FooterArea-about h3, .FooterArea-link h3, .FooterArea-support h3 {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+}
+
+
+
+@media (max-width: 400px) {
+  .FooterArea-about ul, .FooterArea-link ul,.FooterArea-support ul  {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* প্রয়োজন হলে মোড়াবে */
+    gap: 20px;
+  }
+
+  .FooterArea-about ul li,.FooterArea-link ul li,.FooterArea-support ul li  {
+    margin-bottom: 30px;
+  }
+
+  .FooterArea-about h3, .FooterArea-link h3, .FooterArea-support h3 {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+}
+
+.FooterArea-email{
+  background: #13a0a5 none repeat scroll 0 0;
+  width: 100%;
+  border-radius: 5px;  
+}
+.FooterArea-email p{
+  padding: 40px; 
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+}
+.footer-input-email{
+    font-size: 13px;
+    font-weight: 500;
+    padding-left: 50px;
+    padding-bottom: 50px;
+}
+.footer-input-email input{
+    background: #1bb4b9 none repeat scroll 0 0;
+    border: none;
+    font-weight: 400;
+    width: 90%;
+    padding-left: 14px;
+    border-radius: 5px;
+    padding: 15px;
+    color: white;
+    outline: none;
+    position: relative;
+}
+.email-input::placeholder {
+  color: white;
+  font-weight: 500;
+}
+.footer-input-email button{
+    background: #1bb4b9;
+    border: none;
+    outline: none;
+    padding:8px; 
+    margin-left: -40px;
+    z-index: 1;
+    position: relative;
+}
+.footer-input-email button i{
+   color: white;
+   font-size: 15px;
+}
+
+.Footer-underline-bottom {
+  width: 100%;
+  height: .1px;
+  background-color: rgb(248, 250, 252, 0.3); /* 🔸 transparency দিয়ে পাতলা look */
+  margin-top: 50px;
+  margin-bottom: 0px;
+}
+
+
+.FooterArea-bottom-copyright span{
+    color: white;
+    font-size: 14px;
+}
+.FooterArea-bottom-sociallinks a{
+    padding-left: 20px;
+}
+.FooterArea-bottom-sociallinks i{
+    color: white;
+    font-size: 14px;
+}
+.FooterArea-bottom-sociallinks i:hover{
+    color: #f5b120;
+}

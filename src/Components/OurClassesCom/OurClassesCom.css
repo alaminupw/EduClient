@@ -1,0 +1,198 @@
+.OurClasses{
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.Class-content h2{
+    color: #333;
+    font-size: 30px;
+    font-weight: 500;
+}
+.Class-content p{
+    color: #666;
+    font-size: 16px;
+    font-weight: 400;
+}
+.class-icon-graduate{
+    color: #1bb4b9;
+}
+
+/* start slide img */
+
+.OurClass-carosol{
+    
+    padding-top: 30px;
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  
+
+  /* Center slide text vertically */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* Custom navigation buttons */
+.custom-swiper-button-prev,
+.custom-swiper-button-next {
+  position: absolute;
+  top: 37%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background-color: #EEEFE0;
+  border-radius: 50%;
+  padding: 10px 20px;
+  font-size: 20px;
+  color: white;
+  cursor: pointer;
+  
+}
+
+.custom-swiper-button-prev {
+  left: -70px; /* Move outside the container */
+}
+
+.custom-swiper-button-next {
+  right: -70px;  /* Move outside the container */
+}
+
+/* Small screens (mobile, tablets etc.) */
+
+@media (max-width: 768px) {
+  .custom-swiper-button-prev {
+    left: 10px; /* image এর ভেতরে আনো */
+  }
+
+  .custom-swiper-button-next {
+    right: 10px;
+  }
+}
+
+.custom-swiper-button-prev:hover {
+  background-color: #1bb4b9;
+}
+
+.custom-swiper-button-next:hover {
+  background-color: #1bb4b9;
+}
+.carosol-slide-img img:hover {
+  filter: brightness(60%);
+}
+.carosol-slide-img {
+  display: flex;
+  flex-direction: column;  /* image + content vertically সাজাবে */
+  align-items: center;
+  text-align: center;
+}
+.carosol-slide-img a {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+}
+.slide-wrapper {
+  width: 100%;
+  height: 75vh;           /* বড় স্ক্রিনে fixed height */
+}
+/* ছোট স্ক্রিনে height auto করে দাও */
+@media (max-width: 768px) {
+  .slide-wrapper {
+    height: auto;         /* content অনুযায়ী height */
+  }
+}
+
+/* Base style for big screens */
+.class-date {
+    background-color: #1bb4b9;
+    display: inline-block;
+    position: absolute;
+    top: 130px;
+    bottom: 130px;
+    left: 140px;
+    padding: 20px 20px;
+    border-radius: 50%;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    opacity: 0;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    pointer-events: none;
+}
+
+/* Small screens (mobile, tablets etc.) */
+@media (max-width: 768px) {
+    .class-date {
+        top: 160px;
+        bottom: auto;
+        left: 45%;
+        padding: 20px;
+        font-size: 10px;
+    }
+}
+
+
+/* Medium screens (tablets) */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .class-date {
+    top: 160px;
+    bottom: auto;
+    left: 45%;
+    font-size: 12px;
+    padding: 8px;
+  }
+}
+
+/* Large screens (desktops) */
+@media (min-width: 1025px) {
+  .class-date {
+    top: 130px;
+    bottom: auto;
+    left: 35%;
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+
+/* Show on hover of the link (image) */
+.carosol-slide-img a:hover .class-date {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Slide title and content */
+
+.slide-class-content {
+  height: auto;           /* content অনুযায়ী height নেবে */
+  padding: 15px 10px;
+  background: #fff;       /* চাইলে background দিও */
+}
+
+.slide-class-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.slide-class-details {
+  font-size: 14px;
+  color: #555;
+}
+.class-info p{
+  padding: 0px 2px;
+  font-size: 13px;
+  font-weight: 500;
+}

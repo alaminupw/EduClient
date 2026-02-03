@@ -1,0 +1,25 @@
+.join-team{
+    background-color: #F0F0F0;
+    padding: 60px 0px;
+}
+
+.join-content h3{
+    font-size: 30px;
+    color: #444444;
+    font-weight: 400;
+}
+.join-content span{
+    font-weight: 600;
+}
+.join-content a{
+    text-decoration: none;
+    margin-top: 5px;
+    padding: 5px 25px;
+    background:#1bb4b9 ;
+    border-radius: 22px;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    display: inline-block;
+    margin-left: 40px;
+}

@@ -1,0 +1,113 @@
+.MessageSection{
+    background: url(../../../src/assets/Images/messagesign.jpg);
+    padding-bottom: 95px;
+    padding-top: 150px;
+    width: 100%;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    background-size: cover;
+    background-position: center;
+}
+/* Left text */
+.message-content-left{
+   margin-left: 60px;
+   padding-top: 75px; 
+}
+/* Form area */
+.subregister-form{
+    margin-top: 30px;
+}
+
+.subregister-form input{
+    margin-bottom: 15px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 3px;
+    font-size: 13px;
+    outline: none;
+}
+/* Right side: textarea + button */
+
+.message-content-right {
+  display: flex;
+  align-items:flex-start; /* textarea আর button vertically center হবে */
+  gap: 15px;
+  flex-wrap: wrap;
+  width: 100%;
+  margin-top: 29px;
+}
+.message-content-right textarea{
+    padding: 10px;
+    border: none;
+    border-radius: 3px;
+    font-size: 13px;
+    outline: none;
+    width: 370px; 
+    height: 150px;
+    resize: none;
+}
+.message-content-right button{
+    margin-top: 55px;
+    margin-left: 20px;
+}
+
+.message-button{
+    background: #1bb4b9 none repeat scroll 0 0;
+    border: none;
+    border-radius: 30px;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 33px;
+    padding: 0 27px;
+    cursor: pointer;
+}
+.message-button:hover{
+    background: #f5b120 none repeat scroll 0 0;
+
+}
+
+/* ✅ Responsive design */
+
+@media (max-width: 992px) {
+  .message-content-left {
+    margin-left: 0;
+    padding-top: 0;
+    text-align: center;
+  }
+
+  .message-content-right {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .message-content-right textarea {
+    width: 100%;
+  }
+
+  .message-content-right button {
+    width: 20%;
+    text-align: center;
+  }
+
+  .subregister-form input {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+    .message-content-right button {
+        width: 25%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 400px) {
+    .message-content-right button {
+        width: 25%;
+        text-align: center;
+    }
+}
+
+

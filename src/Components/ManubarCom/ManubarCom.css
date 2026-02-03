@@ -1,0 +1,118 @@
+
+.Mainmanu-area{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.logo-edu{
+    padding: 20px 0px;
+}
+
+.logo-edu img{
+    max-width: 100%;
+    height: auto;
+}
+.manu-content{
+    padding-top: 32px;
+}
+.nav-container{
+    padding-right: 0px;
+}
+.manu-items ul li a{
+    color: #444444;
+    font-weight: 700;
+    font-size: 13px;
+    padding-right: 20px;
+}
+.manu-items ul li{
+    padding-right: 20px;
+}
+
+.dropdown-content-menu{
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+    border-top: 2px solid #1bb4b9 !important; /* width + style + color */
+    border-radius: 0px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+    padding-left: 10px;
+    padding-right: 110px;
+    margin-left: -20px;
+    display: block !important;  /* sub navbar show hide */
+    
+}
+.dropdown-content-menu li a{
+    padding-top:10px;
+    padding-bottom: 10px;
+    background-color: white !important;
+}
+
+.header-search {
+    cursor: pointer;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: relative; /* for search-option */
+}
+
+.search-menu {
+    background: #f5b120 none repeat scroll 0 0;
+    border-radius: 50px;
+    display: inline-block;
+    height: 36px;
+    padding-top: 7px;
+    text-align: center;
+    width: 36px;
+}
+.search-menu i{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding-left: 17px;
+    padding-top: 3px;
+    color: white;
+}
+.search-option{
+    position:absolute;
+    left: -124px;
+    height: 50px;
+}
+
+#search-form{
+    display: flex;
+    color: #666666;
+    font-size: 15px;
+    font-weight: 300;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+    border-top: 1px solid #1bb4b9;
+}
+
+.input-search{
+    height: 50px;
+    width: 244px;
+    border: none;
+    outline: none !important;
+    padding: 0px 10px;
+}
+.submit{
+    border: none;
+    background: white;
+}
+.submit span i{
+    color: #1bb4b9 !important;
+    font-size: 19px;
+}
+
+
+
+/* ছোট screen এ center */
+@media (max-width: 991.98px) {
+  .navbar-nav {
+    align-items: center !important;
+    text-align: center !important;
+  }
+
+  .navbar-nav .nav-item {
+    width: 100% !important;
+  }
+}
+

@@ -1,0 +1,209 @@
+.TopNavbar{
+    background-color: #1bb4b9;  
+}
+.topbar-time{
+    background-color: #f5b120;
+    color: white;
+    padding: 10px 16px;
+}
+.topbar-time span{
+    font-size: 13px;
+}
+.topbar-social-icon{
+    padding: 10px 0px;
+}
+.social-icon{
+    padding-right: 20px;
+    
+}
+.social-icon i{
+    color: white;
+}
+.social-icon i:hover{
+    color: #f5b120;
+}
+
+/* Extra small (very small phones) */
+@media (max-width: 400px) {
+  .topbar-time{
+    background-color: #f5b120;
+    color: white;
+    padding: 15px 10px;
+}
+  .topbar-time span{
+    font-size: 10px;
+}
+}
+
+@media (max-width: 400px) {
+  .social-icon{
+    padding-right: 16px;   
+}
+}
+
+.topbar-login-signup {
+  display: flex;
+  justify-content: flex-end; /* সবগুলোকে ডান দিকে নেবে */
+  gap: 25px; /* login আর signup এর মাঝে ফাঁকা */
+  align-items: center; /* vertical center */
+}
+
+@media (max-width: 600px) { 
+  .topbar-login-signup {
+    justify-content: center;      /* আইটেমগুলোকে মাঝখানে (center) আনার জন্য */
+  }
+}
+
+.topbar-login-signup ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.topbar-login-signup li {
+  display: inline-block;
+}
+
+.topbar-login-signup a {
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+}
+.topbar-login-signup li a i{
+  padding-right: 20px;
+}
+.topbar-login-signup a:hover {
+    color: #f5b120;
+}
+
+.login-section {
+  position: relative; /* child form এ position handle হবে */
+  padding: 10px 0px;
+}
+
+.login-form {
+  position: absolute;
+  top: 100%;   /* Login button এর একদম নিচে */
+  left: -50px;
+  background: #fff;
+  padding: 20px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+  z-index: 999;
+  min-width: 312px;
+}
+
+.login-form h4 {
+  margin-bottom: 15px;
+  font-weight: 600;
+  border-bottom: 1px solid #f0f0f0;  
+  padding-bottom: 11px;
+}
+
+.form-box {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+.form-box i {
+  margin-right: 8px;
+  color: #777;
+}
+
+.form-box input {
+  border: none;
+  outline: none;
+  width: 100%;
+  background: transparent;
+  border-left: 1px solid #ddd;
+  padding-left: 10px;
+}
+
+.button-box {
+  text-align: right;
+}
+
+.login-btn {
+  background: #1bb4b9;
+  border: none;
+  padding: 4px 20px;
+  border-radius: 20px;
+  color: #fff;
+  cursor: pointer;
+  align-items: center;
+}
+
+.login-btn:hover {
+  background: #f5b120;
+}
+
+
+.signup-section{
+  position: relative; /* child form এ position handle হবে */
+  padding: 10px 0px;
+}
+
+.signup-form {
+  position: absolute;
+  top: 100%;   /* Login button এর একদম নিচে */
+  left: -130px;
+  background: #fff;
+  padding: 20px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+  z-index: 999;
+  min-width: 312px;
+}
+
+.signup-form h4 {
+  margin-bottom: 15px;
+  font-weight: 600;
+  border-bottom: 1px solid #f0f0f0;  
+  padding-bottom: 11px;
+}
+
+.signup-form-box {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+.signup-form-box i {
+  margin-right: 8px;
+  color: #777;
+}
+
+.signup-form-box input {
+  border: none;
+  outline: none;
+  width: 100%;
+  background: transparent;
+  border-left: 1px solid #ddd;
+  padding-left: 10px;
+}
+
+
+.register-button-box {
+  text-align: right;
+}
+
+.signup-btn {
+  background: #1bb4b9;
+  border: none;
+  padding: 4px 20px;
+  border-radius: 20px;
+  color: #fff;
+  cursor: pointer;
+  align-items: center;
+}
+
+.signup-btn:hover {
+  background: #f5b120;
+}

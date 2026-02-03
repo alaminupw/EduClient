@@ -1,0 +1,115 @@
+.activity-area{
+    padding: 40px 0px;
+}
+.activity-item {
+  display: flex;
+  flex-direction: column; /* নিচে নিচে সাজাবে */
+  align-items: center;     /* horizontally center */
+  justify-content: center; /* vertically center */
+  text-align: center;      /* text center align */
+  height: 100%;            /* যদি parent container-এর height fix থাকে */
+}
+.activity-icon{
+    width: 165px;
+    height: 160px;
+    background-color: white;
+    border: 1px solid #1bb4b9;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.activity-icon:hover{
+    background-color: #1bb4b9;
+}
+
+.activity-icon i{
+    color: #1bb4b9;
+    font-size: 60px;
+}
+.activity-icon:hover i {
+  color: white;
+}
+.activity-content h4{
+    font-size: 20px;
+    color: #1bb4b9;
+    margin: 15px 0px;
+}
+.activity-content p{
+    font-size: 13px;
+    color: #666;;
+    
+}
+
+.activity-icon-toys{
+    width: 165px;
+    height: 160px;
+    background-color: white;
+    border: 1px solid #f5b120;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.activity-icon-toys:hover{
+    background-color: #f5b120;
+}
+
+.activity-icon-toys i{
+    color: #f5b120;
+    font-size: 60px;
+}
+.activity-icon-toys:hover i {
+  color: white;
+}
+.activity-content h3{
+    font-size: 20px;
+    color: #f5b120;
+    margin: 15px 0px;
+}
+
+.activity-icon-act{
+    width: 165px;
+    height: 160px;
+    background-color: white;
+    border: 1px solid #93c524;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.activity-icon-act:hover{
+    background-color: #93c524;
+}
+
+.activity-icon-act i{
+    color: #93c524;
+    font-size: 60px;
+}
+.activity-icon-act:hover i {
+  color: white;
+}
+.activity-content h2{
+    font-size: 20px;
+    color: #93c524;
+    margin: 15px 0px;
+}
+
+.activity-icon-edu{
+    width: 165px;
+    height: 160px;
+    background-color: white;
+    border: 1px solid #28a8e3;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.activity-icon-edu:hover{
+    background-color: #28a8e3;
+}
+
+.activity-icon-edu i{
+    color: #28a8e3;
+    font-size: 60px;
+}
+.activity-icon-edu:hover i {
+  color: white;
+}
+.activity-content h1{
+    font-size: 20px;
+    color: #28a8e3;
+    margin: 15px 0px;
+}
